@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Level 3 DFD - Voice to Sign" id="Level3">
+    <mxGraphModel dx="1426" dy="881" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="speaker" value="Non-Signer&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="viewer" value="Sign Language&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="260" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p31" value="3.1&#xa;Capture&#xa;Audio" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="250" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p32" value="3.2&#xa;Speech&#xa;Recognition" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="250" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p33" value="3.3&#xa;Split Text&#xa;into Tokens" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="250" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p34" value="3.4&#xa;Fetch Sign&#xa;Images" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="710" y="250" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p35" value="3.5&#xa;Display Sign&#xa;Sequence" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="250" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="d2" value="D2&#xa;Text&#xa;Buffer" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="520" y="130" width="100" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="d3" value="D3&#xa;Sign Image&#xa;Library" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="710" y="130" width="110" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="Spoken Input" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="speaker" target="p31">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2" value="Audio Stream" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p31" target="p32">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f3" value="Recognized Text" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p32" target="d2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f4" value="Buffered Text" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="d2" target="p33">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f5" value="Letter Tokens" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p33" target="p34">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f6" value="Sign Images" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="d3" target="p34">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f7" value="Ordered Sign Output" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p34" target="p35">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f8" value="Displayed Sign Sequence" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p35" target="viewer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

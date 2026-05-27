@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Level 2 DFD - Sign to Voice" id="Level2">
+    <mxGraphModel dx="1426" dy="881" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="signUser" value="Sign Language&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="listener" value="Non-Signer&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="260" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p21" value="2.1&#xa;Webcam&#xa;Capture" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="250" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p22" value="2.2&#xa;Detect Hand&#xa;Landmarks" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="250" width="150" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p23" value="2.3&#xa;Extract&#xa;Features" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="250" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p24" value="2.4&#xa;Classify&#xa;Sign" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="250" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p25" value="2.5&#xa;Form Word /&#xa;Sentence" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="160" width="140" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="p26" value="2.6&#xa;Generate&#xa;Speech" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="350" width="140" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="d1" value="D1&#xa;Model&#xa;Store" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="700" y="120" width="100" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="d2" value="D2&#xa;Text&#xa;Buffer" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="700" y="380" width="100" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="Hand Gestures" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="signUser" target="p21">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2" value="Video Frames" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p21" target="p22">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f3" value="Hand Points" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p22" target="p23">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f4" value="Feature Vector" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p23" target="p24">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f5" value="Model Parameters" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="d1" target="p24">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f6" value="Predicted Label" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p24" target="p25">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f7" value="Words / Sentences" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p25" target="d2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f8" value="Buffered Text" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="d2" target="p26">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f9" value="Speech Output" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="p26" target="listener">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

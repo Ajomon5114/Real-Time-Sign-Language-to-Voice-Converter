@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Level 0 DFD - Context Diagram" id="Level0">
+    <mxGraphModel dx="1426" dy="881" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="signUser" value="Sign Language&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="200" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="system" value="Bidirectional Sign Language&#xa;Communication System" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="180" width="280" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="normalUser" value="Non-Signer&#xa;User" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="980" y="200" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="Sign Gestures" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="signUser" target="system">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2" value="Sign Image Output" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="system" target="signUser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f3" value="Voice Input" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="normalUser" target="system">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f4" value="Text and Voice Output" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="system" target="normalUser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
